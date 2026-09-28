@@ -134,6 +134,10 @@ class AuditTrapMoneyLost(Range):
     range_start = 5
     range_end = 100
     default = 33
+
+class DamageLink(Toggle):
+    """Enables DamageLink, where if one linked player takes damage, every linked player takes damage."""
+    display_name: str = "Damage Link"
     
 
 
@@ -151,6 +155,7 @@ class REPOGameOptions(PerGameCommonOptions):
     starting_level_type: StartingLevelType
     filler_item_weights: FillerItemWeights
     audit_trap_money_lost: AuditTrapMoneyLost
+    damage_link: DamageLink
     death_link: DeathLink
 
     
