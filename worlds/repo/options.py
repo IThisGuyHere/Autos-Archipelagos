@@ -138,6 +138,10 @@ class AuditTrapMoneyLost(Range):
 class DamageLink(Toggle):
     """Enables DamageLink, where if one linked player takes damage, every linked player takes damage."""
     display_name: str = "Damage Link"
+
+class EnergyLink(Toggle):
+    """Enables EnergyLink, where players can transfer energy between the truck and a shared multiworld bank at any time."""
+    display_name: str = "Energy Link"
     
 
 
@@ -156,6 +160,7 @@ class REPOGameOptions(PerGameCommonOptions):
     filler_item_weights: FillerItemWeights
     audit_trap_money_lost: AuditTrapMoneyLost
     damage_link: DamageLink
+    energy_link: EnergyLink
     death_link: DeathLink
 
     

@@ -226,6 +226,7 @@ class REPOWorld(World):
             "monster_hunt": bool(self.options.monster_hunt.value),
             "audit_trap_money_lost": int(self.options.audit_trap_money_lost.value),
             "damage_link": bool(self.options.damage_link.value),
+            "energy_link": bool(self.options.energy_link.value),
             "death_link": bool(self.options.death_link.value)
         }
         return slot_data
